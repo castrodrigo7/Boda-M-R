@@ -1359,8 +1359,9 @@
        ========================================================================== */
        .music-toggle-btn {
       position: fixed;
-      bottom: 4.5rem;
-      right: 1.4rem;
+      bottom: 1.4rem;
+      left: 1.4rem;
+      right: auto;
       z-index: 9999;
       display: inline-flex;
       align-items: center;
@@ -1379,6 +1380,15 @@
       transition: var(--transition);
     }
 
+    @media (max-width: 600px) {
+      .music-toggle-btn {
+        bottom: 1rem;
+        left: 1rem;
+        right: auto;
+        padding: 0.6rem 0.9rem;
+      }
+    }
+
     .music-toggle-btn:hover {
       background-color: var(--color-gold-light);
       border-color: var(--color-gold);
@@ -1394,14 +1404,6 @@
     .music-icon {
       font-size: 1rem;
       line-height: 1;
-    }
-
-    @media (max-width: 600px) {
-      .music-toggle-btn {
-        bottom: 1rem;
-        right: 1rem;
-        padding: 0.6rem 0.9rem;
-      }
     }
 
   </style>
